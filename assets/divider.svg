@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 6" width="100%" height="6">
+  <defs>
+    <linearGradient id="d" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00b4d8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sweep { animation: move 3.6s ease-in-out infinite alternate; }
+      @keyframes move { from { transform: translateX(-180px); } to { transform: translateX(180px); } }
+    </style>
+  </defs>
+  <rect x="0" y="2.2" width="1000" height="1.5" fill="#1e293b" rx="1"/>
+  <rect class="sweep" x="280" y="1.2" width="440" height="3.2" fill="url(#d)" rx="2"/>
+</svg>
