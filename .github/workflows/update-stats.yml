@@ -1,0 +1,49 @@
+name: Auto-Update Profile Stats
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'assets/stats.svg'
+      - 'assets/top_langs.svg'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-stats
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Regenerate stats.svg and top_langs.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: Annuraj-Tech
+        run: node scripts/update-profile-stats.js
+
+      - name: Commit updated SVGs if changed
+        run: |
+          if [ -z "$(git status --porcelain assets/stats.svg assets/top_langs.svg)" ]; then
+            echo "Stats SVGs are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg assets/top_langs.svg
+          git commit -m "chore: auto-update profile stats & top languages [skip ci]"
+          git push
