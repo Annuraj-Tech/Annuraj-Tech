@@ -1,6 +1,6 @@
-<!-- Animated Hero Header -->
+<!-- Custom Animated PCB/Wave Hero Header (self-hosted — zero downtime) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:0a3069,100:00b4d8&height=220&section=header&text=Annuraj&fontSize=62&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=ECE%20Undergraduate%20%E2%80%A2%20FPGA%20%26%20VLSI%20%E2%80%A2%20Semiconductor%20Devices&descAlignY=58&descSize=18&descColor=bae6fd" alt="Annuraj Header" width="100%"/>
+  <img src="./assets/header.svg" alt="Annuraj — ECE Undergraduate, FPGA & VLSI, Semiconductor Devices" width="100%"/>
 </p>
 
 <!-- Animated Typing Tagline -->
@@ -25,9 +25,9 @@
   <img src="https://komarev.com/ghpvc/?username=Annuraj-Tech&color=0284c7&style=for-the-badge&label=VIEWS" alt="Profile Views"/>
 </p>
 
-<!-- Thin Gradient Divider -->
+<!-- Animated Gradient Divider -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:00b4d8,100:0d1117&height=2" width="90%" alt="divider"/>
+  <img src="./assets/divider.svg" width="95%" alt="divider"/>
 </p>
 
 ## 01 // Engineering Profile
@@ -177,12 +177,13 @@ flowchart LR
 ## 05 // GitHub Analytics & Activity
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Annuraj-Tech&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=00b4d8&text_color=e2e8f0&ring_color=00b4d8" alt="GitHub Stats"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Annuraj-Tech&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages"/>
+  <img src="./assets/stats.svg" width="48%" alt="Annuraj GitHub Stats"/>
+  &nbsp;
+  <img src="./assets/top_langs.svg" width="48%" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Annuraj-Tech&hide_border=true&background=0d1117&ring=00b4d8&fire=38bdf8&currStreakLabel=bae6fd&sideLabels=e2e8f0&dates=94a3b8&stroke=1e293b" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Annuraj-Tech&hide_border=true&background=0d1117&stroke=1e293b&ring=00b4d8&fire=38bdf8&currStreakNum=38bdf8&sideNums=f8fafc&currStreakLabel=bae6fd&sideLabels=cbd5e1&dates=94a3b8" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
@@ -212,7 +213,7 @@ flowchart LR
   <sub>Open to collaborations in <strong>VLSI / RTL Design</strong>, <strong>FPGA Acceleration</strong>, <strong>Compact Device Modeling</strong>, and <strong>Embedded Hardware</strong>.</sub>
 </p>
 
-<!-- Animated Footer Wave -->
+<!-- Custom Animated Footer Wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,50:0a3069,100:0d1117&height=115&section=footer&animation=twinkling" alt="Footer Wave" width="100%"/>
+  <img src="./assets/footer.svg" alt="Footer Wave" width="100%"/>
 </p>
