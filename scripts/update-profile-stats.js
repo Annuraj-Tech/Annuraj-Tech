@@ -118,12 +118,12 @@ async function fetchLanguageTotals(repos) {
     if (repo.fork) continue;
     try {
       const langs = await fetchJson(repo.languages_url);
-      const isVerilogARepo = /veriloga|verilog[-_ ]a|\bsekv\b|\bekv[-_ ]?(nmos|pmos)\b/i.test(
+      const isVerilogARepo = /veriloga|verilog[-_ ]a|\bsekv\b|\bekv[-_ ]?(nmos|pmos)\b|1t1r|synaptic|neuromorphic/i.test(
         `${repo.name} ${repo.description || ''} ${(repo.topics || []).join(' ')}`
       );
       for (const [lang, bytes] of Object.entries(langs)) {
         let key = lang;
-        if (isVerilogARepo && (lang === 'Verilog' || lang === 'Verilog-A' || lang === 'Raku' || lang === 'Perl 6')) {
+        if (lang === 'SourcePawn' || lang === 'Raku' || lang === 'Perl 6' || (isVerilogARepo && (lang === 'Verilog' || lang === 'Verilog-A'))) {
           key = 'Verilog-A';
         }
         totals[key] = (totals[key] || 0) + bytes;
