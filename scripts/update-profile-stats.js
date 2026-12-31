@@ -123,7 +123,7 @@ async function fetchLanguageTotals(repos) {
       );
       for (const [lang, bytes] of Object.entries(langs)) {
         let key = lang;
-        if (isVerilogARepo && (lang === 'Verilog' || lang === 'Verilog-A')) {
+        if (isVerilogARepo && (lang === 'Verilog' || lang === 'Verilog-A' || lang === 'Raku' || lang === 'Perl 6')) {
           key = 'Verilog-A';
         }
         totals[key] = (totals[key] || 0) + bytes;
