@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="196" viewBox="0 0 440 196">
+  <defs>
+    <linearGradient id="sg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a192f"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <style>
+      .hdr { font-family: 'Segoe UI', Ubuntu, sans-serif; font-weight: 700; font-size: 16px; fill: #38bdf8; }
+      .lbl { font-family: 'Segoe UI', Ubuntu, sans-serif; font-size: 13px; fill: #cbd5e1; }
+      .val { font-family: 'Consolas', 'Courier New', monospace; font-weight: 700; font-size: 14px; fill: #f8fafc; }
+      .sub { font-family: 'Consolas', monospace; font-size: 10px; fill: #64748b; }
+      .arc { stroke-dasharray: 205 260; animation: spin 1.6s ease-out forwards; }
+    </style>
+  </defs>
+  <rect width="438" height="194" x="1" y="1" rx="10" fill="url(#sg)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="24" y="34" class="hdr">Annuraj&#39;s GitHub Stats</text>
+
+  <!-- Left stat rows -->
+  <text x="24" y="68" class="lbl">Public Repositories</text>
+  <text x="268" y="68" class="val" text-anchor="end">26</text>
+
+  <text x="24" y="96" class="lbl">ECE / VLSI / FPGA Repos</text>
+  <text x="268" y="96" class="val" text-anchor="end">14</text>
+
+  <text x="24" y="124" class="lbl">Total Contributions</text>
+  <text x="268" y="124" class="val" text-anchor="end">117</text>
+
+  <text x="24" y="152" class="lbl">Total Stars Earned</text>
+  <text x="268" y="152" class="val" text-anchor="end">2</text>
+
+  <text x="24" y="176" class="sub">Followers: 1  •  Forks: 0  •  Since Jan 2025</text>
+
+  <!-- Right circular focus badge -->
+  <circle cx="358" cy="106" r="46" fill="none" stroke="#1e293b" stroke-width="7"/>
+  <circle cx="358" cy="106" r="46" fill="none" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"
+          transform="rotate(-90 358 106)" class="arc"/>
+  <text x="358" y="102" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="800" font-size="22" fill="#38bdf8">14/26</text>
+  <text x="358" y="120" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">ECE / HW</text>
+</svg>
