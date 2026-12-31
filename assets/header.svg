@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="100%" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14"/>
+      <stop offset="50%" stop-color="#0a2540"/>
+      <stop offset="100%" stop-color="#06395a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00b4d8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00b4d8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0a3069" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#00b4d8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0a3069" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#38bdf8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .trace { fill: none; stroke: #38bdf8; stroke-opacity: 0.22; stroke-width: 1.5; }
+      .pulse { fill: none; stroke: #7dd3fc; stroke-width: 2.2; stroke-dasharray: 28 240; stroke-linecap: round; filter: url(#glow); animation: travel 4.5s linear infinite; }
+      .pulse2 { animation-delay: -1.8s; animation-duration: 5.5s; }
+      .pulse3 { animation-delay: -3.1s; animation-duration: 4.8s; }
+      .pulse4 { animation-delay: -0.9s; animation-duration: 6.0s; }
+      @keyframes travel { to { stroke-dashoffset: -268; } }
+      .wave1 { animation: drift 10s ease-in-out infinite alternate; }
+      @keyframes drift { from { transform: translateX(0px); } to { transform: translateX(-45px); } }
+      .dot { fill: #38bdf8; opacity: 0.6; animation: blink 3s ease-in-out infinite; }
+      @keyframes blink { 0%,100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+      .title { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; font-weight: 800; font-size: 58px; fill: #ffffff; letter-spacing: 1px; }
+      .subtitle { font-family: 'Consolas', 'Courier New', monospace; font-size: 17px; fill: #bae6fd; letter-spacing: 1.2px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="240" rx="12" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="12" fill="url(#grid)"/>
+
+  <!-- Subtle left PCB traces -->
+  <path class="trace" d="M0 70 H110 L145 105 H235"/>
+  <path class="pulse" d="M0 70 H110 L145 105 H235"/>
+  <path class="trace" d="M0 140 H90 L130 100 H185"/>
+  <path class="pulse pulse2" d="M0 140 H90 L130 100 H185"/>
+  <circle class="dot" cx="235" cy="105" r="3.5"/>
+  <circle class="dot" cx="185" cy="100" r="3" style="animation-delay:-1s"/>
+  <circle class="dot" cx="110" cy="70" r="2.5" style="animation-delay:-2s"/>
+
+  <!-- Subtle right PCB traces -->
+  <path class="trace" d="M1200 65 H1085 L1045 105 H960"/>
+  <path class="pulse pulse3" d="M1200 65 H1085 L1045 105 H960"/>
+  <path class="trace" d="M1200 135 H1100 L1060 95 H1010"/>
+  <path class="pulse pulse4" d="M1200 135 H1100 L1060 95 H1010"/>
+  <circle class="dot" cx="960" cy="105" r="3.5" style="animation-delay:-0.5s"/>
+  <circle class="dot" cx="1010" cy="95" r="3" style="animation-delay:-1.7s"/>
+  <circle class="dot" cx="1085" cy="65" r="2.5" style="animation-delay:-2.4s"/>
+
+  <!-- Top glow bar -->
+  <rect x="200" y="0" width="800" height="2.5" fill="url(#accent)"/>
+
+  <!-- Hero Text -->
+  <text x="600" y="108" text-anchor="middle" class="title">Annuraj</text>
+  <rect x="430" y="122" width="340" height="2" fill="url(#accent)"/>
+  <text x="600" y="154" text-anchor="middle" class="subtitle">ECE UNDERGRADUATE • FPGA &amp; VLSI • SEMICONDUCTOR DEVICES</text>
+
+  <!-- Subtle Animated Bottom Wave -->
+  <g class="wave1">
+    <path d="M-40 198 C160 168, 360 226, 580 194 C800 162, 1020 224, 1280 190 L1280 250 L-40 250 Z" fill="url(#waveGrad1)"/>
+  </g>
+  <path d="M0 218 C240 198, 480 236, 740 214 C960 196, 1100 228, 1200 214 L1200 245 L0 245 Z" fill="url(#waveGrad2)"/>
+</svg>
