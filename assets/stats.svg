@@ -13,7 +13,7 @@
       .lbl { font-family: 'Segoe UI', Ubuntu, sans-serif; font-size: 13px; fill: #cbd5e1; }
       .val { font-family: 'Consolas', 'Courier New', monospace; font-weight: 700; font-size: 14px; fill: #f8fafc; }
       .sub { font-family: 'Consolas', monospace; font-size: 10px; fill: #64748b; }
-      .arc { stroke-dasharray: 171.3 290; }
+      .arc { stroke-dasharray: 175.5 290; }
     </style>
   </defs>
   <rect width="438" height="194" x="1" y="1" rx="10" fill="url(#sg)" stroke="#1e293b" stroke-width="1.5"/>
@@ -21,13 +21,13 @@
 
   <!-- Left stat rows -->
   <text x="24" y="68" class="lbl">Public Repositories</text>
-  <text x="268" y="68" class="val" text-anchor="end">27</text>
+  <text x="268" y="68" class="val" text-anchor="end">28</text>
 
   <text x="24" y="96" class="lbl">ECE / VLSI / FPGA Repos</text>
-  <text x="268" y="96" class="val" text-anchor="end">16</text>
+  <text x="268" y="96" class="val" text-anchor="end">17</text>
 
   <text x="24" y="124" class="lbl">Total Contributions</text>
-  <text x="268" y="124" class="val" text-anchor="end">249</text>
+  <text x="268" y="124" class="val" text-anchor="end">255</text>
 
   <text x="24" y="152" class="lbl">Total Stars Earned</text>
   <text x="268" y="152" class="val" text-anchor="end">6</text>
@@ -38,6 +38,6 @@
   <circle cx="358" cy="106" r="46" fill="none" stroke="#1e293b" stroke-width="7"/>
   <circle cx="358" cy="106" r="46" fill="none" stroke="url(#ring)" stroke-width="7" stroke-linecap="round"
           transform="rotate(-90 358 106)" class="arc"/>
-  <text x="358" y="102" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="800" font-size="22" fill="#38bdf8">16/27</text>
+  <text x="358" y="102" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="800" font-size="22" fill="#38bdf8">17/28</text>
   <text x="358" y="120" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#94a3b8">ECE / HW</text>
 </svg>
